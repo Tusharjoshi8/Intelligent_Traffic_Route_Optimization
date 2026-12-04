@@ -1,13 +1,17 @@
 """Objective functions for signal optimization."""
 import numpy as np
 
-from signal_data import INTERSECTION_DATA, SIGNAL_CONFIG
+if __package__:
+    from .signal_data import INTERSECTION_DATA, SIGNAL_CONFIG
+else:
+    from signal_data import INTERSECTION_DATA, SIGNAL_CONFIG
 
 
 def calculate_direction_delay(
     traffic_volume,
     lanes,
-    green_time
+    green_time,
+    signal_config=None,
 ):
     """
     Estimate average vehicle delay for one direction.
@@ -15,8 +19,9 @@ def calculate_direction_delay(
     This is a simplified signal-delay model.
     """
 
-    cycle_time = SIGNAL_CONFIG["cycle_time"]
-    saturation_flow = SIGNAL_CONFIG["saturation_flow"]
+    signal_config = signal_config or SIGNAL_CONFIG
+    cycle_time = signal_config["cycle_time"]
+    saturation_flow = signal_config["saturation_flow"]
 
     # Calculate traffic capacity in vehicles per hour
     capacity = (
@@ -55,19 +60,25 @@ def calculate_direction_delay(
     return delay
 
 
-def calculate_total_delay(green_times):
+def calculate_total_delay(
+    green_times,
+    intersection_data=None,
+    signal_config=None,
+):
 
-    directions = list(INTERSECTION_DATA.keys())
+    intersection_data = intersection_data or INTERSECTION_DATA
+    signal_config = signal_config or SIGNAL_CONFIG
+    directions = list(intersection_data.keys())
 
     # Check number of green-time values
     if len(green_times) != len(directions):
         return float("inf")
 
-    cycle_time = SIGNAL_CONFIG["cycle_time"]
-    clearance_time = SIGNAL_CONFIG["clearance_time"]
+    cycle_time = signal_config["cycle_time"]
+    clearance_time = signal_config["clearance_time"]
 
-    minimum_green = SIGNAL_CONFIG["minimum_green_time"]
-    maximum_green = SIGNAL_CONFIG["maximum_green_time"]
+    minimum_green = signal_config["minimum_green_time"]
+    maximum_green = signal_config["maximum_green_time"]
 
     available_green = cycle_time - clearance_time
 
@@ -89,15 +100,16 @@ def calculate_total_delay(green_times):
     # Calculate delay for every direction
     for index, direction in enumerate(directions):
 
-        traffic = INTERSECTION_DATA[direction]["traffic_volume"]
-        lanes = INTERSECTION_DATA[direction]["lanes"]
+        traffic = intersection_data[direction]["traffic_volume"]
+        lanes = intersection_data[direction]["lanes"]
 
         green_time = green_times[index]
 
         delay = calculate_direction_delay(
             traffic,
             lanes,
-            green_time
+            green_time,
+            signal_config,
         )
 
         total_weighted_delay += traffic * delay

@@ -1,0 +1,3 @@
+dataset,source_speed_file,source_adjacency_file,rows_before,rows_after,sensor_count,start_time,end_time,sampling_interval,missing_timestamps_inserted,missing_speed_cells_filled,invalid_speed_cells_replaced,adjacency_nonzero_density
+METR-LA,vel_metr_la.csv,wam_metr_la.csv,34272,34272,207,2012-03-01T00:00:00,2012-06-27T23:55:00,5min,0,0,0,0.5149852258336851
+PEMS-BAY,vel_pems_bay.csv,wam_pems_bay.csv,52116,52128,325,2017-01-01T00:00:00,2017-06-30T23:55:00,5min,12,3900,0,0.36621082621082623

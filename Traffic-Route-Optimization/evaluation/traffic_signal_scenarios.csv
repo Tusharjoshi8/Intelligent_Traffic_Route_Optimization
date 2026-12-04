@@ -1,0 +1,13 @@
+Scenario,Volume_Scale,Approach,Traffic_Volume_Vehicles_per_Hour,Lanes,Input_Type
+low,0.75,North,675.0,2,synthetic scaled project example; not observed counts
+low,0.75,South,525.0,2,synthetic scaled project example; not observed counts
+low,0.75,East,900.0,2,synthetic scaled project example; not observed counts
+low,0.75,West,750.0,2,synthetic scaled project example; not observed counts
+base,1.0,North,900.0,2,synthetic scaled project example; not observed counts
+base,1.0,South,700.0,2,synthetic scaled project example; not observed counts
+base,1.0,East,1200.0,2,synthetic scaled project example; not observed counts
+base,1.0,West,1000.0,2,synthetic scaled project example; not observed counts
+peak,1.25,North,1125.0,2,synthetic scaled project example; not observed counts
+peak,1.25,South,875.0,2,synthetic scaled project example; not observed counts
+peak,1.25,East,1500.0,2,synthetic scaled project example; not observed counts
+peak,1.25,West,1250.0,2,synthetic scaled project example; not observed counts

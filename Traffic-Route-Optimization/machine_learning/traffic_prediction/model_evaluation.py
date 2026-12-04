@@ -22,11 +22,11 @@ DATA_DIR = (
     / "model_data"
 )
 
-MODEL_DIR = PROJECT_ROOT / "machine_learning" / "models"
+MODEL_DIR = PROJECT_ROOT/"machine_learning"/"models"
 
-TEST_PATH = DATA_DIR / "test_data.csv"
-MODEL_PATH = MODEL_DIR / "traffic_model.json"
-METADATA_PATH = MODEL_DIR / "model_metadata.json"
+TEST_PATH = DATA_DIR /"test_data.csv"
+MODEL_PATH = MODEL_DIR/"traffic_model.json"
+METADATA_PATH = MODEL_DIR/"model_metadata.json"
 
 
 def evaluate_traffic_model():

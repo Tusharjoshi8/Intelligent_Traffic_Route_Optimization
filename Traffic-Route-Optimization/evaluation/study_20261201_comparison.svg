@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="900" viewBox="0 0 1250 900">
+<rect width="100%" height="100%" fill="white"/>
+<text x="550" y="32" text-anchor="middle" font-size="22" font-family="Arial">Algorithm comparison: per-instance mean quality and runtime</text>
+<text x="24" y="81" font-size="17" font-family="Arial" font-weight="bold">CVRP / OR-Library - Mean route distance</text>
+<text x="24" y="115" font-size="12" font-family="Arial">Ant Colony Optimization</text>
+<rect x="250" y="99" width="383.86" height="20" fill="#1769aa"/><text x="638.86" y="114" font-size="11" font-family="Arial">1260.080</text>
+<rect x="720" y="99" width="160.00" height="20" fill="#1769aa" opacity="0.75"/><text x="1045.00" y="114" font-size="11" font-family="Arial">1.953s | 100.0% feasible</text>
+<text x="24" y="150" font-size="12" font-family="Arial">Genetic Algorithm</text>
+<rect x="250" y="134" width="399.92" height="20" fill="#e67e22"/><text x="654.92" y="149" font-size="11" font-family="Arial">1312.793</text>
+<rect x="720" y="134" width="8.92" height="20" fill="#e67e22" opacity="0.75"/><text x="893.92" y="149" font-size="11" font-family="Arial">0.109s | 100.0% feasible</text>
+<text x="24" y="185" font-size="12" font-family="Arial">Simulated Annealing</text>
+<rect x="250" y="169" width="400.00" height="20" fill="#238b45"/><text x="655.00" y="184" font-size="11" font-family="Arial">1313.057</text>
+<rect x="720" y="169" width="2.87" height="20" fill="#238b45" opacity="0.75"/><text x="887.87" y="184" font-size="11" font-family="Arial">0.035s | 100.0% feasible</text>
+<text x="24" y="220" font-size="12" font-family="Arial">Particle Swarm Optimization</text>
+<rect x="250" y="204" width="399.95" height="20" fill="#8e44ad"/><text x="654.95" y="219" font-size="11" font-family="Arial">1312.908</text>
+<rect x="720" y="204" width="7.19" height="20" fill="#8e44ad" opacity="0.75"/><text x="892.19" y="219" font-size="11" font-family="Arial">0.088s | 100.0% feasible</text>
+<text x="250" y="248" font-size="11" font-family="Arial">Quality metric</text><text x="720" y="248" font-size="11" font-family="Arial">Runtime (bar); feasibility shown as text</text>
+<text x="24" y="286" font-size="17" font-family="Arial" font-weight="bold">Solomon VRPTW - Mean route distance</text>
+<text x="24" y="320" font-size="12" font-family="Arial">Ant Colony Optimization</text>
+<rect x="250" y="304" width="400.00" height="20" fill="#1769aa"/><text x="655.00" y="319" font-size="11" font-family="Arial">1563.143</text>
+<rect x="720" y="304" width="160.00" height="20" fill="#1769aa" opacity="0.75"/><text x="1045.00" y="319" font-size="11" font-family="Arial">1.261s | 100.0% feasible</text>
+<text x="24" y="355" font-size="12" font-family="Arial">Genetic Algorithm</text>
+<rect x="250" y="339" width="399.34" height="20" fill="#e67e22"/><text x="654.34" y="354" font-size="11" font-family="Arial">1560.573</text>
+<rect x="720" y="339" width="10.36" height="20" fill="#e67e22" opacity="0.75"/><text x="895.36" y="354" font-size="11" font-family="Arial">0.082s | 100.0% feasible</text>
+<text x="24" y="390" font-size="12" font-family="Arial">Simulated Annealing</text>
+<rect x="250" y="374" width="398.91" height="20" fill="#238b45"/><text x="653.91" y="389" font-size="11" font-family="Arial">1558.869</text>
+<rect x="720" y="374" width="3.55" height="20" fill="#238b45" opacity="0.75"/><text x="888.55" y="389" font-size="11" font-family="Arial">0.028s | 100.0% feasible</text>
+<text x="24" y="425" font-size="12" font-family="Arial">Particle Swarm Optimization</text>
+<rect x="250" y="409" width="399.70" height="20" fill="#8e44ad"/><text x="654.70" y="424" font-size="11" font-family="Arial">1561.984</text>
+<rect x="720" y="409" width="9.81" height="20" fill="#8e44ad" opacity="0.75"/><text x="894.81" y="424" font-size="11" font-family="Arial">0.077s | 100.0% feasible</text>
+<text x="250" y="453" font-size="11" font-family="Arial">Quality metric</text><text x="720" y="453" font-size="11" font-family="Arial">Runtime (bar); feasibility shown as text</text>
+<text x="24" y="491" font-size="17" font-family="Arial" font-weight="bold">Hyderabad road CVRP - Mean road distance (km)</text>
+<text x="24" y="525" font-size="12" font-family="Arial">Ant Colony Optimization</text>
+<rect x="250" y="509" width="349.62" height="20" fill="#1769aa"/><text x="604.62" y="524" font-size="11" font-family="Arial">17.067</text>
+<rect x="720" y="509" width="160.00" height="20" fill="#1769aa" opacity="0.75"/><text x="1045.00" y="524" font-size="11" font-family="Arial">0.123s | 100.0% feasible</text>
+<text x="24" y="560" font-size="12" font-family="Arial">Genetic Algorithm</text>
+<rect x="250" y="544" width="397.40" height="20" fill="#e67e22"/><text x="652.40" y="559" font-size="11" font-family="Arial">19.400</text>
+<rect x="720" y="544" width="33.96" height="20" fill="#e67e22" opacity="0.75"/><text x="918.96" y="559" font-size="11" font-family="Arial">0.026s | 100.0% feasible</text>
+<text x="24" y="595" font-size="12" font-family="Arial">Simulated Annealing</text>
+<rect x="250" y="579" width="400.00" height="20" fill="#238b45"/><text x="655.00" y="594" font-size="11" font-family="Arial">19.527</text>
+<rect x="720" y="579" width="18.11" height="20" fill="#238b45" opacity="0.75"/><text x="903.11" y="594" font-size="11" font-family="Arial">0.014s | 100.0% feasible</text>
+<text x="24" y="630" font-size="12" font-family="Arial">Particle Swarm Optimization</text>
+<rect x="250" y="614" width="398.64" height="20" fill="#8e44ad"/><text x="653.64" y="629" font-size="11" font-family="Arial">19.461</text>
+<rect x="720" y="614" width="22.36" height="20" fill="#8e44ad" opacity="0.75"/><text x="907.36" y="629" font-size="11" font-family="Arial">0.017s | 100.0% feasible</text>
+<text x="250" y="658" font-size="11" font-family="Arial">Quality metric</text><text x="720" y="658" font-size="11" font-family="Arial">Runtime (bar); feasibility shown as text</text>
+<text x="24" y="696" font-size="17" font-family="Arial" font-weight="bold">Synthetic signal timing - Objective score (delay + queue penalty)</text>
+<text x="24" y="730" font-size="12" font-family="Arial">Ant Colony Optimization</text>
+<rect x="250" y="714" width="400.00" height="20" fill="#1769aa"/><text x="655.00" y="729" font-size="11" font-family="Arial">2003.742</text>
+<rect x="720" y="714" width="69.09" height="20" fill="#1769aa" opacity="0.75"/><text x="954.09" y="729" font-size="11" font-family="Arial">0.431s | 100.0% feasible</text>
+<text x="24" y="765" font-size="12" font-family="Arial">Genetic Algorithm</text>
+<rect x="250" y="749" width="393.36" height="20" fill="#e67e22"/><text x="648.36" y="764" font-size="11" font-family="Arial">1970.500</text>
+<rect x="720" y="749" width="160.00" height="20" fill="#e67e22" opacity="0.75"/><text x="1045.00" y="764" font-size="11" font-family="Arial">0.998s | 100.0% feasible</text>
+<text x="24" y="800" font-size="12" font-family="Arial">Simulated Annealing</text>
+<rect x="250" y="784" width="393.49" height="20" fill="#238b45"/><text x="648.49" y="799" font-size="11" font-family="Arial">1971.154</text>
+<rect x="720" y="784" width="62.77" height="20" fill="#238b45" opacity="0.75"/><text x="947.77" y="799" font-size="11" font-family="Arial">0.392s | 100.0% feasible</text>
+<text x="24" y="835" font-size="12" font-family="Arial">Particle Swarm Optimization</text>
+<rect x="250" y="819" width="393.36" height="20" fill="#8e44ad"/><text x="648.36" y="834" font-size="11" font-family="Arial">1970.465</text>
+<rect x="720" y="819" width="118.28" height="20" fill="#8e44ad" opacity="0.75"/><text x="1003.28" y="834" font-size="11" font-family="Arial">0.738s | 100.0% feasible</text>
+<text x="250" y="863" font-size="11" font-family="Arial">Quality metric</text><text x="720" y="863" font-size="11" font-family="Arial">Runtime (bar); feasibility shown as text</text>
+</svg>

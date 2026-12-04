@@ -1,0 +1,5 @@
+Algorithm,Mean_Vehicles,Mean_Distance_km,Feasibility_Rate,Mean_Evaluations,Mean_Runtime_Seconds
+Ant Colony Optimization,5.0,17.067189342762166,1.0,500.0,0.12250885334409152
+Genetic Algorithm,5.0,19.399819265845476,1.0,500.0,0.026003043341916054
+Particle Swarm Optimization,5.0,19.460645842035948,1.0,500.0,0.017118620011024176
+Simulated Annealing,5.0,19.526820034459387,1.0,500.0,0.013869570005529871

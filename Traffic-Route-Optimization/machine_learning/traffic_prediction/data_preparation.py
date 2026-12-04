@@ -63,7 +63,7 @@ def prepare_traffic_data():
 
     # Step 5: Select prediction target
     y = data["traffic_volume"]
-
+    
     print("\nInput features:", X.shape)
     print("Prediction target:", y.shape)
 

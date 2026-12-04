@@ -1,0 +1,33 @@
+Dataset,Test,Comparison,N_Instances,Statistic,P_Value,Holm_Adjusted_P,Tie_Correction,Interpretation
+CVRP (VRPNC),Average rank (lower is better),Ant Colony Optimization,14,1.3214285714285714,,,,Descriptive ranking; based on per-instance mean objective.
+CVRP (VRPNC),Average rank (lower is better),Genetic Algorithm,14,2.642857142857143,,,,Descriptive ranking; based on per-instance mean objective.
+CVRP (VRPNC),Average rank (lower is better),Simulated Annealing,14,3.4642857142857144,,,,Descriptive ranking; based on per-instance mean objective.
+CVRP (VRPNC),Average rank (lower is better),Particle Swarm Optimization,14,2.5714285714285716,,,,Descriptive ranking; based on per-instance mean objective.
+CVRP (VRPNC),Friedman chi-square approximation,All four algorithms,14,21.207692307692316,9.532108434113869e-05,,0.9285714285714286,Tie-corrected asymptotic chi-square p-value on per-instance mean-objective ranks.
+CVRP (VRPNC),Paired Wilcoxon signed-rank (normal approximation),Ant Colony Optimization vs Genetic Algorithm,13,12.0,0.02109797172477839,0.08439188689911356,,Two-sided asymptotic p-value; Holm-adjusted across six pairs in this dataset.
+CVRP (VRPNC),Paired Wilcoxon signed-rank (normal approximation),Ant Colony Optimization vs Simulated Annealing,14,1.0,0.001366663519194972,0.00819998111516983,,Two-sided asymptotic p-value; Holm-adjusted across six pairs in this dataset.
+CVRP (VRPNC),Paired Wilcoxon signed-rank (normal approximation),Ant Colony Optimization vs Particle Swarm Optimization,14,1.0,0.001366663519194972,0.00819998111516983,,Two-sided asymptotic p-value; Holm-adjusted across six pairs in this dataset.
+CVRP (VRPNC),Paired Wilcoxon signed-rank (normal approximation),Genetic Algorithm vs Simulated Annealing,10,5.0,0.024932455602863113,0.08439188689911356,,Two-sided asymptotic p-value; Holm-adjusted across six pairs in this dataset.
+CVRP (VRPNC),Paired Wilcoxon signed-rank (normal approximation),Genetic Algorithm vs Particle Swarm Optimization,13,41.0,0.7798284326401872,0.7798284326401872,,Two-sided asymptotic p-value; Holm-adjusted across six pairs in this dataset.
+CVRP (VRPNC),Paired Wilcoxon signed-rank (normal approximation),Simulated Annealing vs Particle Swarm Optimization,11,9.0,0.03667129456483241,0.08439188689911356,,Two-sided asymptotic p-value; Holm-adjusted across six pairs in this dataset.
+Intersection Signal (synthetic),Average rank (lower is better),Ant Colony Optimization,3,4.0,,,,Descriptive ranking; based on per-instance mean objective.
+Intersection Signal (synthetic),Average rank (lower is better),Genetic Algorithm,3,2.3333333333333335,,,,Descriptive ranking; based on per-instance mean objective.
+Intersection Signal (synthetic),Average rank (lower is better),Simulated Annealing,3,2.6666666666666665,,,,Descriptive ranking; based on per-instance mean objective.
+Intersection Signal (synthetic),Average rank (lower is better),Particle Swarm Optimization,3,1.0,,,,Descriptive ranking; based on per-instance mean objective.
+Intersection Signal (synthetic),Inferential tests,Not run,3,,,,,Too few independent instances for the requested across-instance tests.
+Road CVRP (OSM),Average rank (lower is better),Ant Colony Optimization,1,1.0,,,,Descriptive ranking; based on per-instance mean objective.
+Road CVRP (OSM),Average rank (lower is better),Genetic Algorithm,1,2.0,,,,Descriptive ranking; based on per-instance mean objective.
+Road CVRP (OSM),Average rank (lower is better),Simulated Annealing,1,4.0,,,,Descriptive ranking; based on per-instance mean objective.
+Road CVRP (OSM),Average rank (lower is better),Particle Swarm Optimization,1,3.0,,,,Descriptive ranking; based on per-instance mean objective.
+Road CVRP (OSM),Inferential tests,Not run,1,,,,,Too few independent instances for the requested across-instance tests.
+VRPTW (Solomon),Average rank (lower is better),Ant Colony Optimization,56,3.892857142857143,,,,Descriptive ranking; based on per-instance mean objective.
+VRPTW (Solomon),Average rank (lower is better),Genetic Algorithm,56,2.1160714285714284,,,,Descriptive ranking; based on per-instance mean objective.
+VRPTW (Solomon),Average rank (lower is better),Simulated Annealing,56,1.4553571428571428,,,,Descriptive ranking; based on per-instance mean objective.
+VRPTW (Solomon),Average rank (lower is better),Particle Swarm Optimization,56,2.5357142857142856,,,,Descriptive ranking; based on per-instance mean objective.
+VRPTW (Solomon),Friedman chi-square approximation,All four algorithms,56,110.60073937153425,8.147951660194227e-24,,0.9660714285714286,Tie-corrected asymptotic chi-square p-value on per-instance mean-objective ranks.
+VRPTW (Solomon),Paired Wilcoxon signed-rank (normal approximation),Ant Colony Optimization vs Genetic Algorithm,53,0.0,2.4559580651137813e-10,1.2279790325568907e-09,,Two-sided asymptotic p-value; Holm-adjusted across six pairs in this dataset.
+VRPTW (Solomon),Paired Wilcoxon signed-rank (normal approximation),Ant Colony Optimization vs Simulated Annealing,55,0.0,1.1386564133270914e-10,6.831938479962548e-10,,Two-sided asymptotic p-value; Holm-adjusted across six pairs in this dataset.
+VRPTW (Solomon),Paired Wilcoxon signed-rank (normal approximation),Ant Colony Optimization vs Particle Swarm Optimization,48,0.0,1.683581624664704e-09,6.734326498658816e-09,,Two-sided asymptotic p-value; Holm-adjusted across six pairs in this dataset.
+VRPTW (Solomon),Paired Wilcoxon signed-rank (normal approximation),Genetic Algorithm vs Simulated Annealing,55,453.0,0.008006145942603517,0.008006145942603517,,Two-sided asymptotic p-value; Holm-adjusted across six pairs in this dataset.
+VRPTW (Solomon),Paired Wilcoxon signed-rank (normal approximation),Genetic Algorithm vs Particle Swarm Optimization,55,406.0,0.002322147848983479,0.004644295697966958,,Two-sided asymptotic p-value; Holm-adjusted across six pairs in this dataset.
+VRPTW (Solomon),Paired Wilcoxon signed-rank (normal approximation),Simulated Annealing vs Particle Swarm Optimization,55,195.0,1.483274591837539e-06,4.449823775512617e-06,,Two-sided asymptotic p-value; Holm-adjusted across six pairs in this dataset.
